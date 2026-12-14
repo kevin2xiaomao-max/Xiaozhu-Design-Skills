@@ -76,6 +76,8 @@ h2{{font-size:24px;margin:6px 0 14px}}h3{{margin:6px 0 6px;font-size:17px}}
 table{{width:100%;border-collapse:collapse;font-size:13.5px}}
 th,td{{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}}
 th{{color:var(--brand)}}td{{color:var(--muted)}}td:first-child{{color:var(--ink);font-weight:600}}
+.tile img{{width:100%;height:auto;display:block;border-radius:14px}}
+.imgcap{{color:var(--muted);font-size:13px;margin:10px 2px 0}}
 footer{{margin-top:28px;color:var(--muted);font-size:13.5px}}a{{color:var(--brand)}}
 @media(max-width:820px){{.bento{{grid-template-columns:repeat(2,1fr)}}
 .hero,.wide,.full{{grid-column:span 2}}}}
@@ -98,10 +100,18 @@ footer{{margin-top:28px;color:var(--muted);font-size:13.5px}}a{{color:var(--bran
 <div class="sw" style="background:#146B52"><i style="color:#F7F7F1">品牌绿</i></div>
 <div class="sw" style="background:#DCEFE6"><i>薄荷泡</i></div>
 </div><p style="color:var(--muted);font-size:14px">暖白纸感打底，绿色只做强调；金额中性，不要金色。</p></div>
-<div class="tile"><h2>侧边栏浮卡</h2><div class="phone"><div class="side"></div><div class="main"></div><div class="dock"></div></div></div>
+<div class="tile"><img src="assets/soda-sidebar.png" alt="Soda 侧边栏浮卡示意"><p class="imgcap">侧边栏浮卡：主页面缩小右移，侧栏独立前景</p></div>
+<div class="tile"><img src="assets/soda-home.png" alt="Soda 首页示意"><p class="imgcap">Soda 首页：经营卡第一焦点，原生底栏+加号</p></div>
+<div class="tile"><img src="assets/soda-report.png" alt="Soda 经营报告示意"><p class="imgcap">经营报告：毛利口径 + 等宽数字</p></div>
 <div class="tile"><h2>优先级</h2><div class="rules"><ul>
 <li><b>用户决定</b>高于 AI 建议</li><li>档案冻结规则高于通用 Skill</li>
 <li>未验证不写已通过，没跑写 <b>NOT RUN</b></li><li>AI 建议不冒充用户决定</li></ul></div></div>
+</div>
+<div class="bento" style="margin-top:14px">
+<section class="tile wide"><h2>同一界面，四种风格</h2><img src="assets/style-board.png" alt="同一界面四种风格对照">
+<p class="imgcap">学 ui-terms 手册的方法：同一任务屏只换风格词对照。Soda 定版为 Apple HIG + 深墨绿，不照搬其他风格。</p></section>
+<section class="tile wide"><h2>图标集 · 深浅底检查</h2><img src="assets/icon-set.png" alt="UI 图标集深浅底对照">
+<p class="imgcap">学 icon-design 的方法：同一组图标在浅/深底、使用尺寸下检查。正式图标用 SF Symbols，自定义只补缺口。</p></section>
 </div>
 <h2 style="margin-top:34px">11 个 Skill</h2>
 <div class="bento">{skill_cards}</div>
