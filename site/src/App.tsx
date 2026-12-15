@@ -112,10 +112,11 @@ export default function App() {
                   with flowing text; at that size "Glass" showed half-cut, and
                   letters resting at the rim get eaten by its refraction.
                   Pad the phrase with spaces so the glyphs sit clear of both
-                  rims, widen the badge so one complete phrase reads in the
-                  middle, and hold the flow still (speed 0). */}
-              <GlassBadge speed={0} className="h-[26px]! w-[148px]! bg-graphite text-white">
-                {'    Liquid Glass    '}
+                  rims, size the badge for exactly one complete repeat, and
+                  hold the flow still (speed 0). Wider (148px) exposed the
+                  neighbouring repeats half-cut at both rims. */}
+              <GlassBadge speed={0} className="h-[26px]! w-[108px]! bg-graphite text-white">
+                {'  Liquid Glass  '}
               </GlassBadge>
             </div>
           </section>
