@@ -53,6 +53,9 @@ for name in EXPECTED:
 # all markdown non-empty + internal relative links valid
 link_re = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 for md in sorted(ROOT.rglob("*.md")):
+    # site/node_modules is installed third-party code, not repo content.
+    if "node_modules" in md.relative_to(ROOT).parts:
+        continue
     text = md.read_text(encoding="utf-8")
     check(bool(text.strip()), f"non-empty: {md.relative_to(ROOT)}")
     for target in link_re.findall(text):

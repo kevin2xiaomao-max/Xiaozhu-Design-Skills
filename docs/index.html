@@ -1,99 +1,17 @@
-<!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>小猪设计 Skills</title>
-<meta name="description" content="小猪个人跨软件设计体系：通用风格核心 + 每款软件独立风格档案 + 验证代码库。">
-<style>
-:root{--paper:#F7F7F1;--ink:#12261E;--muted:#5C6B62;--line:#E2E6DC;--mint:#DCEFE6;--brand:#146B52;--deep:#061A13}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);
-font-family:-apple-system,"PingFang SC","Noto Sans SC",sans-serif;line-height:1.6}
-main{max-width:1120px;margin:0 auto;padding:40px 20px 64px}
-.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.tile{background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px;overflow:hidden}
-.hero{grid-column:span 3;background:var(--deep);color:#F7F7F1;border:none;position:relative}
-.eyebrow{color:#7ED3B2;letter-spacing:.18em;font-size:12px;margin:0}
-h1{font-size:clamp(34px,6vw,54px);line-height:1.12;margin:12px 0 12px}
-.lede{color:#A9BDB2;margin:0;max-width:560px}
-.bubbles{position:absolute;right:26px;top:22px;opacity:.9}
-.stat{display:flex;flex-direction:column;justify-content:center}
-.stat b{font-size:44px;line-height:1;color:var(--brand)}
-.stat span{color:var(--muted);font-size:14px;margin-top:8px}
-.layer b{color:var(--brand)}.layer p{color:var(--muted);margin:8px 0 0;font-size:14px}
-.wide{grid-column:span 2}.full{grid-column:span 4}
-h2{font-size:24px;margin:6px 0 14px}h3{margin:6px 0 6px;font-size:17px}
-.card{display:block;color:inherit;text-decoration:none}
-.card:hover{border-color:var(--brand)}.card p{color:var(--muted);margin:0;font-size:13.5px}
-.slug{color:var(--brand);font-family:ui-monospace,monospace;font-size:12.5px}
-.swatches{display:flex;gap:10px;margin-top:14px}
-.sw{flex:1;height:64px;border-radius:14px;border:1px solid var(--line);position:relative}
-.sw i{position:absolute;left:10px;bottom:8px;font-style:normal;font-size:11px;font-family:ui-monospace,monospace}
-.phone{width:118px;height:218px;border:2px solid var(--ink);border-radius:26px;margin:6px auto;position:relative;background:var(--paper)}
-.phone .side{position:absolute;left:10px;top:34px;width:52px;height:120px;border-radius:10px;background:var(--mint)}
-.phone .main{position:absolute;right:8px;top:26px;width:58px;height:150px;border-radius:14px;background:#fff;border:1px solid var(--line);box-shadow:-6px 8px 18px rgba(6,26,19,.12)}
-.phone .dock{position:absolute;left:22px;right:22px;bottom:12px;height:20px;border-radius:10px;background:var(--deep)}
-.rules ul{margin:0;padding-left:20px;color:var(--muted)}.rules li{margin:9px 0}.rules b{color:var(--ink)}
-table{width:100%;border-collapse:collapse;font-size:13.5px}
-th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th{color:var(--brand)}td{color:var(--muted)}td:first-child{color:var(--ink);font-weight:600}
-.tile img{width:100%;height:auto;display:block;border-radius:14px}
-.imgcap{color:var(--muted);font-size:13px;margin:10px 2px 0}
-footer{margin-top:28px;color:var(--muted);font-size:13.5px}a{color:var(--brand)}
-@media(max-width:820px){.bento{grid-template-columns:repeat(2,1fr)}
-.hero,.wide,.full{grid-column:span 2}}
-</style></head><body><main>
-<div class="bento">
-<section class="tile hero">
-<svg class="bubbles" width="150" height="120" viewBox="0 0 150 120" fill="none" stroke="#7ED3B2" stroke-width="5">
-<circle cx="112" cy="34" r="24"/><circle cx="66" cy="66" r="15"/><circle cx="126" cy="92" r="10" fill="#7ED3B2" stroke="none"/><circle cx="30" cy="100" r="7" fill="#7ED3B2" stroke="none"/></svg>
-<p class="eyebrow">XIAOZHU DESIGN SKILLS</p><h1>小猪设计 Skills</h1>
-<p class="lede">个人跨软件设计体系：第二、第三款软件有自己的风格，验证过的代码沉淀入库。不从零开始，也不照抄上一款。</p></section>
-<div class="tile stat"><b>12</b><span>个 Skill<br>按任务加载</span></div>
-<div class="tile layer"><b>01 · 通用核心</b><p>skills/ — 跨软件的小猪风格与工程能力。</p></div>
-<div class="tile layer"><b>02 · 风格档案</b><p>profiles/ — 每款软件一份，Soda 是第一个，新软件新建不照抄。</p></div>
-<div class="tile layer"><b>03 · 验证代码库</b><p>verified-code/ — 带证据等级入库，未验证进候选，被否记 rejected。</p></div>
-<div class="tile stat"><b>7</b><span>条验证条目<br>A / B / 候选 / 已否</span></div>
-<div class="tile wide"><h2>色彩地基</h2>
-<div class="swatches">
-<div class="sw" style="background:#F7F7F1"><i>Paper #F7F7F1</i></div>
-<div class="sw" style="background:#061A13"><i style="color:#F7F7F1">Deep #061A13</i></div>
-<div class="sw" style="background:#146B52"><i style="color:#F7F7F1">品牌绿</i></div>
-<div class="sw" style="background:#DCEFE6"><i>薄荷泡</i></div>
-</div><p style="color:var(--muted);font-size:14px">暖白纸感打底，绿色只做强调；金额中性，不要金色。</p></div>
-<div class="tile"><img src="assets/soda-sidebar.png" alt="Soda 侧边栏浮卡示意"><p class="imgcap">侧边栏浮卡：主页面缩小右移，侧栏独立前景</p></div>
-<div class="tile"><img src="assets/soda-home.png" alt="Soda 首页示意"><p class="imgcap">Soda 首页：经营卡第一焦点，原生底栏+加号</p></div>
-<div class="tile"><img src="assets/soda-report.png" alt="Soda 经营报告示意"><p class="imgcap">经营报告：毛利口径 + 等宽数字</p></div>
-<div class="tile"><h2>优先级</h2><div class="rules"><ul>
-<li><b>用户决定</b>高于 AI 建议</li><li>档案冻结规则高于通用 Skill</li>
-<li>未验证不写已通过，没跑写 <b>NOT RUN</b></li><li>AI 建议不冒充用户决定</li></ul></div></div>
-</div>
-<div class="bento" style="margin-top:14px">
-<section class="tile wide"><h2>同一界面，四种风格</h2><img src="assets/style-board.png" alt="同一界面四种风格对照">
-<p class="imgcap">学 ui-terms 手册的方法：同一任务屏只换风格词对照。Soda 定版为 Apple HIG + 深墨绿，不照搬其他风格。</p></section>
-<section class="tile wide"><h2>图标集 · 深浅底检查</h2><img src="assets/icon-set.png" alt="UI 图标集深浅底对照">
-<p class="imgcap">学 icon-design 的方法：同一组图标在浅/深底、使用尺寸下检查。正式图标用 SF Symbols，自定义只补缺口。</p></section>
-</div>
-<h2 style="margin-top:34px">12 个 Skill</h2>
-<div class="bento"><a class="tile card" href="https://github.com/kevin2xiaomao-max/Xiaozhu-Design-Skills/blob/main/skills/agent-workflow/SKILL.md"><span class="slug">agent-workflow</span><h3>agent-workflow</h3><p>给外部 AI agent 派活、排批次、审回报时加载：Appwright/DeepSeek/Muse/xcross/agent-iphone/Codex 分工、步数限制、交接格式与用户最终放行权。</p></a>
-<a class="tile card" href="https://github.com/kevin2xiaomao-max/Xiaozhu-Design-Skills/blob/main/skills/app-style-profile/SKILL.md"><span class="slug">app-style-profile</span><h3>app-style-profile</h3><p>为第二、第三款新软件建立独立风格档案时加载：定与已有软件的差异与家族感、色彩字体材质动效图标方向，并按模板落档冻结。改已有软件档案的冻结规则时也加载。</p></a>
-<a class="tile card" href="https://github.com/kevin2xiaomao-max/Xiaozhu-Design-Skills/blob/main/skills/ios-motion/SKILL.md"><span class="slug">ios-motion</span><h3>ios-motion</h3><p>做 iOS 动效、手势、转场时加载：弹簧参数、matchedGeometryEffect、数字与符号过渡、滚动效果、触感与 Reduce Motion 降级；手势类必须真机录屏验证。</p></a>
-<a class="tile card" href="https://github.com/kevin2xiaomao-max/Xiaozhu-Design-Skills/blob/main/skills/ios-performance/SKILL.md"><span class="slug">ios-performance</span><h3>ios-performance</h3><p>处理卡顿、内存、冷启动、壁纸/玻璃成本时加载：隔离实验方法、Instruments 与真机测量、回归记录。没有证据不删玻璃动画功能，不用全局 opacity 掩盖问题。</p></a>
-<a class="tile card" href="https://github.com/kevin2xiaomao-max/Xiaozhu-Design-Skills/blob/main/skills/ios-qa-release/SKILL.md"><span class="slug">ios-qa-release</span><h3>ios-qa-release</h3><p>测试、验收、发布时加载：编译、静态审计、深浅截图、真机验证、无障碍与回归的证据标准；报告严格区分 PASS/FAIL/BLOCKED/NOT RUN，未执行不推测通过。</p></a>
-<a class="tile card" href="https://github.com/kevin2xiaomao-max/Xiaozhu-Design-Skills/blob/main/skills/ios-sidebar-navigation/SKILL.md"><span class="slug">ios-sidebar-navigation</span><h3>ios-sidebar-navigation</h3><p>做 Muse 式侧边栏/浮卡导航时加载：主页面与底栏整体缩小右移、侧栏独立前景、统一 CardMetrics 几何、手势分别真机验证。禁过期旧参数，禁自绘底栏。</p></a>
-<a class="tile card" href="https://github.com/kevin2xiaomao-max/Xiaozhu-Design-Skills/blob/main/skills/ios-theme-system/SKILL.md"><span class="slug">ios-theme-system</span><h3>ios-theme-system</h3><p>做主题系统、深浅色、毛玻璃/实色、节日主题时加载：全局统一、两档材质、降级规则与切换性能验证。禁 Gaussian 与 UIBlurEffect 第三档，禁玻璃叠玻璃。</p></a>
-<a class="tile card" href="https://github.com/kevin2xiaomao-max/Xiaozhu-Design-Skills/blob/main/skills/privacy-ai-safety/SKILL.md"><span class="slug">privacy-ai-safety</span><h3>privacy-ai-safety</h3><p>涉及 AI 解析、语音图片入账、API Key、分享卡、通知锁屏内容时加载：确认卡后才写入、本地规则不冒充真 AI、敏感经营信息不外露。</p></a>
-<a class="tile card" href="https://github.com/kevin2xiaomao-max/Xiaozhu-Design-Skills/blob/main/skills/swiftui-engineering/SKILL.md"><span class="slug">swiftui-engineering</span><h3>swiftui-engineering</h3><p>写、改、评审 SwiftUI 代码时加载：架构拆分、状态数据流、SwiftData、并发、内存生命周期、无障碍与测试的通用工程规则。通用建议不覆盖各软件 profile 的冻结规则。</p></a>
-<a class="tile card" href="https://github.com/kevin2xiaomao-max/Xiaozhu-Design-Skills/blob/main/skills/verified-code-library/SKILL.md"><span class="slug">verified-code-library</span><h3>verified-code-library</h3><p>复用旧代码/参数或把新验证结果入库时加载：证据等级 A/B/C、入库字段、候选与 rejected 管理、过期参数 superseded 标注。验证过的必须沉淀，未验证不得冒充。</p></a>
-<a class="tile card" href="https://github.com/kevin2xiaomao-max/Xiaozhu-Design-Skills/blob/main/skills/web-motion/SKILL.md"><span class="slug">web-motion</span><h3>web-motion</h3><p>做网页/HTML 界面动效、微交互、产品演示动画或逐帧导出视频时加载：弹簧物理预设、确定性 draw(t) 时间函数、27 类微交互配方与导出钩子；原生 iOS 动效仍走 ios-motion。</p></a>
-<a class="tile card" href="https://github.com/kevin2xiaomao-max/Xiaozhu-Design-Skills/blob/main/skills/xiaozhu-design/SKILL.md"><span class="slug">xiaozhu-design</span><h3>xiaozhu-design</h3><p>小猪通用风格核心：设计或改版任何 iOS 界面、评审视觉方案、写界面提示词时加载。定义跨软件的视觉底线与决策纪律；具体软件的色彩与冻结规则以其 profiles 档案为准。</p></a></div>
-<div class="bento" style="margin-top:14px"><section class="tile full"><h2>验证代码库</h2>
-<table><tr><th>条目</th><th>状态</th><th>证据</th><th>来源</th><th>复用范围</th></tr><tr><td>\1</td><td>verified</td><td>A</td><td>Soda 第一批</td><td>2026-12-14</td><td>原生 TabView 加号</td></tr>
-<tr><td>\1</td><td>verified</td><td>B</td><td>Soda 截图实测</td><td>2026-12-14</td><td>底色与颜色分工基线</td></tr>
-<tr><td>\1</td><td>verified</td><td>B</td><td>swiftui-motion skill</td><td>2026-12-13</td><td>全软件动效默认</td></tr>
-<tr><td>\1</td><td>verified</td><td>B</td><td>Soda 性能实验</td><td>2026-12-14</td><td>壁纸/玻璃成本评估</td></tr>
-<tr><td>\1</td><td>candidate</td><td>C</td><td>Soda 2-B 报告</td><td>2026-12-15</td><td>侧栏几何参考，未放行</td></tr>
-<tr><td>\1</td><td>candidate</td><td>C</td><td>主题实施报告</td><td>2026-12-14</td><td>主题两档参考，待复审</td></tr>
-<tr><td>\1</td><td>rejected</td><td>A</td><td>用户否决</td><td>2026-12-15</td><td>防重复提案</td></tr>
-<tr><td>\1</td><td>candidate</td><td>C</td><td>d3motion-pro 技能包（用户上传）</td><td>2026-12-16</td><td>网页弹簧/确定性导出参考，未实测</td></tr></table></section></div>
-<footer>源码与完整规范在 <a href="https://github.com/kevin2xiaomao-max/Xiaozhu-Design-Skills">GitHub 仓库</a>；
-本地校验 <code>python3 scripts/validate-skills.py</code>，网站由 <code>scripts/build-site.py</code> 生成。MIT License。</footer>
-</main></body></html>
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>小猪设计 Skills</title>
+    <meta
+      name="description"
+      content="小猪个人跨软件设计体系：通用风格核心 + 每款软件独立风格档案 + 验证代码库。"
+    />
+    <script type="module" crossorigin src="./assets/index-DBwWvbbN.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BKJOQUOF.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

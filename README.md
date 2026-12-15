@@ -73,7 +73,25 @@
 - `verified-code/`：验证代码库（registry 索引 + entries 条目）
 - `templates/`：实施/审计/审查/发布/新档案/入库模板
 - `scripts/validate-skills.py`：本地校验，`python3 scripts/validate-skills.py`
+- `site/`：网站的 React 工程（见下），构建产物输出到 `docs/` 由 GitHub Pages 发布
 
 ## 网站
 
-https://kevin2xiaomao-max.github.io/Xiaozhu-Design-Skills/ （由 `scripts/build-site.py` 从 Skill frontmatter 与 registry 生成，改内容后重跑）
+https://kevin2xiaomao-max.github.io/Xiaozhu-Design-Skills/
+
+React + Vite + Tailwind CSS v4 工程在 `site/`，液态玻璃组件逐字复制自
+[bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass)
+（MIT，基准 commit `eb79ea7`，许可见 `site/src/components/liquid-glass/LICENSE`），
+只复制实际用到的 GlassButton / GlassTabs / GlassBadge / GlassCard 及其引擎文件，
+`index.ts` 为只导出已复制组件的精简版。Skill 卡片与验证代码库表格在构建时由
+`site/scripts/generate-data.mjs` 从 `skills/*/SKILL.md` frontmatter 与
+`verified-code/registry.md` 生成，不硬编码清单。
+
+重建并发布（改 Skill / registry 内容后重跑，再提交 `docs/` 的变化）：
+
+```bash
+cd site && npm install && npm run build
+```
+
+旧的 `scripts/build-site.py` 静态生成流程已被取代并删除，避免两套流程互相覆盖
+`docs/index.html`；历史版本在 Git 记录里。

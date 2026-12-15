@@ -1,0 +1,66 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-paper: #f7f7f1;
+  --color-ink: #12261e;
+  --color-muted: #5c6b62;
+  --color-line: #e2e6dc;
+  --color-mint: #dcefe6;
+  --color-brand: #146b52;
+  --color-deep: #061a13;
+  --color-bubble: #7ed3b2;
+  --font-sans: -apple-system, 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Plain bento panels: frosted where supported, solid where not.
+   The liquid-glass controls/cards sit on top of this; panels stay plain
+   per upstream guidance (glass is for controls and small cards). */
+.tile {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(18, 38, 30, 0.09);
+  border-radius: 28px;
+  box-shadow: 0 10px 30px rgba(6, 26, 19, 0.06);
+  backdrop-filter: blur(14px) saturate(1.35);
+  -webkit-backdrop-filter: blur(14px) saturate(1.35);
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .tile {
+    background: #ffffff;
+  }
+}
+
+@keyframes bubble-drift {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-14px);
+  }
+}
+
+.bubble-drift {
+  animation: bubble-drift 7s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .bubble-drift {
+    animation: none;
+  }
+}
