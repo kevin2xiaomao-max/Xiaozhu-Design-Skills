@@ -108,7 +108,15 @@ export default function App() {
               <GlassButton size="lg" asChild>
                 <a href={REPO}>GitHub 仓库</a>
               </GlassButton>
-              <GlassBadge className="bg-brand text-white">Glass</GlassBadge>
+              {/* Upstream badge defaults to 64x22px for one short word ("New")
+                  with flowing text; at that size "Glass" showed half-cut, and
+                  letters resting at the rim get eaten by its refraction.
+                  Pad the phrase with spaces so the glyphs sit clear of both
+                  rims, size the badge for exactly one complete repeat, and
+                  hold the flow still (speed 0). */}
+              <GlassBadge speed={0} className="h-[26px]! w-[108px]! bg-brand text-white">
+                {'  Liquid Glass  '}
+              </GlassBadge>
             </div>
           </section>
 
