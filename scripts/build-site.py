@@ -88,7 +88,7 @@ footer{{margin-top:28px;color:var(--muted);font-size:13.5px}}a{{color:var(--bran
 <circle cx="112" cy="34" r="24"/><circle cx="66" cy="66" r="15"/><circle cx="126" cy="92" r="10" fill="#7ED3B2" stroke="none"/><circle cx="30" cy="100" r="7" fill="#7ED3B2" stroke="none"/></svg>
 <p class="eyebrow">XIAOZHU DESIGN SKILLS</p><h1>小猪设计 Skills</h1>
 <p class="lede">个人跨软件设计体系：第二、第三款软件有自己的风格，验证过的代码沉淀入库。不从零开始，也不照抄上一款。</p></section>
-<div class="tile stat"><b>11</b><span>个 Skill<br>按任务加载</span></div>
+<div class="tile stat"><b>{len(skills)}</b><span>个 Skill<br>按任务加载</span></div>
 <div class="tile layer"><b>01 · 通用核心</b><p>skills/ — 跨软件的小猪风格与工程能力。</p></div>
 <div class="tile layer"><b>02 · 风格档案</b><p>profiles/ — 每款软件一份，Soda 是第一个，新软件新建不照抄。</p></div>
 <div class="tile layer"><b>03 · 验证代码库</b><p>verified-code/ — 带证据等级入库，未验证进候选，被否记 rejected。</p></div>
@@ -113,7 +113,7 @@ footer{{margin-top:28px;color:var(--muted);font-size:13.5px}}a{{color:var(--bran
 <section class="tile wide"><h2>图标集 · 深浅底检查</h2><img src="assets/icon-set.png" alt="UI 图标集深浅底对照">
 <p class="imgcap">学 icon-design 的方法：同一组图标在浅/深底、使用尺寸下检查。正式图标用 SF Symbols，自定义只补缺口。</p></section>
 </div>
-<h2 style="margin-top:34px">11 个 Skill</h2>
+<h2 style="margin-top:34px">{len(skills)} 个 Skill</h2>
 <div class="bento">{skill_cards}</div>
 <div class="bento" style="margin-top:14px"><section class="tile full"><h2>验证代码库</h2>
 <table><tr><th>条目</th><th>状态</th><th>证据</th><th>来源</th><th>复用范围</th></tr>{reg_rows}</table></section></div>

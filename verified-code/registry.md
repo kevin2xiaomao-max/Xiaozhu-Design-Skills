@@ -9,3 +9,4 @@
 | [soda-sidebar-2b](entries/soda-sidebar-2b.md) | candidate | C | Soda 2-B 报告 | 2026-12-15 | 侧栏几何参考，未放行 |
 | [soda-theme-center-b1b6](entries/soda-theme-center-b1b6.md) | candidate | C | 主题实施报告 | 2026-12-14 | 主题两档参考，待复审 |
 | [soda-icon-concepts-20261215](entries/soda-icon-concepts-20261215.md) | rejected | A | 用户否决 | 2026-12-15 | 防重复提案 |
+| [d3motion-web-motion](entries/d3motion-web-motion.md) | candidate | C | d3motion-pro 技能包（用户上传） | 2026-12-16 | 网页弹簧/确定性导出参考，未实测 |

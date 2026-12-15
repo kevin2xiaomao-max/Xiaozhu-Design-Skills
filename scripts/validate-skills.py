@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """小猪设计 Skills 本地校验（标准库 only）。
 
-检查：11 个 skill 存在、frontmatter 完整、name=目录名、description 非空、
+检查：12 个 skill 存在、frontmatter 完整、name=目录名、description 非空、
 md 非空、references 引用存在、重复 name、内部相对链接有效、
 verified-code 条目含状态字段。输出 PASS/FAIL 明细，失败 exit 非 0。
 """
@@ -14,7 +14,7 @@ EXPECTED = [
     "xiaozhu-design", "app-style-profile", "swiftui-engineering", "ios-motion",
     "ios-performance", "ios-theme-system", "ios-sidebar-navigation",
     "privacy-ai-safety", "ios-qa-release", "agent-workflow",
-    "verified-code-library",
+    "verified-code-library", "web-motion",
 ]
 SECTIONS = ["Purpose", "When to Use", "Required Context", "Core Rules",
             "Workflow", "Forbidden Actions", "Verification",

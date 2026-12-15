@@ -31,6 +31,7 @@
 | 给新软件定风格 | app-style-profile + xiaozhu-design | 新建 profile |
 | 写 / 改 SwiftUI 代码 | swiftui-engineering | 该软件 profile |
 | 动效、手势、转场 | ios-motion | ios-qa-release（真机验证） |
+| 网页动效 / 演示动画 / 逐帧导出 | web-motion | 该软件 profile（色彩优先） |
 | 卡顿、内存、冷启动 | ios-performance | ios-motion（如涉及动画） |
 | 主题、深浅色、玻璃/实色 | ios-theme-system | 该软件 profile |
 | 侧边栏 / 浮卡导航 | ios-sidebar-navigation | ios-motion |
@@ -67,7 +68,7 @@
 
 ## 目录
 
-- `skills/`：11 个 Agent Skill，每个含 SKILL.md 与 references/
+- `skills/`：12 个 Agent Skill，每个含 SKILL.md 与 references/
 - `profiles/`：每款软件的风格档案（soda.md 为首个）
 - `verified-code/`：验证代码库（registry 索引 + entries 条目）
 - `templates/`：实施/审计/审查/发布/新档案/入库模板
