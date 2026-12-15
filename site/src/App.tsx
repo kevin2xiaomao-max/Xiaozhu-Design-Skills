@@ -30,10 +30,10 @@ const LAYERS = [
 ]
 
 const SWATCHES = [
-  { bg: '#F7F7F1', label: 'Paper #F7F7F1', dark: false },
-  { bg: '#061A13', label: 'Deep #061A13', dark: true },
-  { bg: '#146B52', label: '品牌绿', dark: true },
-  { bg: '#DCEFE6', label: '薄荷泡', dark: false },
+  { bg: '#FAFAFA', label: 'Paper #FAFAFA', dark: false },
+  { bg: '#0A0A0A', label: 'Deep #0A0A0A', dark: true },
+  { bg: '#262626', label: '石墨 #262626', dark: true },
+  { bg: '#EDEDED', label: '雾灰 #EDEDED', dark: false },
 ]
 
 const SODA_IMAGES = [
@@ -45,14 +45,14 @@ const SODA_IMAGES = [
 function Backdrop() {
   return (
     <div aria-hidden className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-paper">
-      {/* Colour for the glass to bend: brand-green glows and soda bubbles only. */}
-      <div className="absolute -top-40 -right-32 size-[34rem] rounded-full bg-mint opacity-90 blur-3xl" />
-      <div className="absolute top-[38%] -left-48 size-[30rem] rounded-full bg-bubble/35 blur-3xl" />
-      <div className="absolute -right-40 bottom-[-12rem] size-[32rem] rounded-full bg-brand/20 blur-3xl" />
-      <div className="bubble-drift absolute top-24 left-[8%] size-24 rounded-full border-[6px] border-bubble/50" />
-      <div className="bubble-drift absolute top-[52%] right-[6%] size-16 rounded-full border-[5px] border-brand/30 [animation-delay:-3s]" />
-      <div className="bubble-drift absolute bottom-[16%] left-[14%] size-10 rounded-full bg-bubble/40 [animation-delay:-5s]" />
-      <div className="absolute top-[78%] right-[22%] size-6 rounded-full bg-brand/30" />
+      {/* Neutral grey glows and bubbles for the glass to bend: light and shade only, no colour. */}
+      <div className="absolute -top-40 -right-32 size-[34rem] rounded-full bg-mist opacity-90 blur-3xl" />
+      <div className="absolute top-[38%] -left-48 size-[30rem] rounded-full bg-smoke/30 blur-3xl" />
+      <div className="absolute -right-40 bottom-[-12rem] size-[32rem] rounded-full bg-graphite/15 blur-3xl" />
+      <div className="bubble-drift absolute top-24 left-[8%] size-24 rounded-full border-[6px] border-smoke/50" />
+      <div className="bubble-drift absolute top-[52%] right-[6%] size-16 rounded-full border-[5px] border-graphite/25 [animation-delay:-3s]" />
+      <div className="bubble-drift absolute bottom-[16%] left-[14%] size-10 rounded-full bg-smoke/35 [animation-delay:-5s]" />
+      <div className="absolute top-[78%] right-[22%] size-6 rounded-full bg-graphite/25" />
     </div>
   )
 }
@@ -67,13 +67,13 @@ export default function App() {
       <main className="mx-auto max-w-6xl px-4 pt-5 pb-16 sm:px-6">
         <header className="mb-4 flex items-center justify-between gap-3">
           <p className="m-0 text-sm font-semibold tracking-wide">
-            小猪设计 <span className="text-brand">Skills</span>
+            小猪设计 <span className="text-ink">Skills</span>
           </p>
           <div className="flex gap-2">
             <GlassButton size="md" asChild>
               <a href="#skills">Skill 列表</a>
             </GlassButton>
-            <GlassButton size="md" material="tinted" className="bg-brand text-white" asChild>
+            <GlassButton size="md" material="tinted" className="bg-ink text-white" asChild>
               <a href={REPO}>GitHub</a>
             </GlassButton>
           </div>
@@ -88,21 +88,21 @@ export default function App() {
               height="104"
               viewBox="0 0 150 120"
               fill="none"
-              stroke="#7ED3B2"
+              stroke="#D4D4D4"
               strokeWidth="5"
             >
               <circle cx="112" cy="34" r="24" />
               <circle cx="66" cy="66" r="15" />
-              <circle cx="126" cy="92" r="10" fill="#7ED3B2" stroke="none" />
-              <circle cx="30" cy="100" r="7" fill="#7ED3B2" stroke="none" />
+              <circle cx="126" cy="92" r="10" fill="#D4D4D4" stroke="none" />
+              <circle cx="30" cy="100" r="7" fill="#D4D4D4" stroke="none" />
             </svg>
-            <p className="m-0 text-xs tracking-[0.18em] text-bubble">XIAOZHU DESIGN SKILLS</p>
+            <p className="m-0 text-xs tracking-[0.18em] text-smoke">XIAOZHU DESIGN SKILLS</p>
             <h1 className="mt-3 mb-3 text-4xl leading-[1.12] font-bold sm:text-[54px]">小猪设计 Skills</h1>
-            <p className="m-0 max-w-[560px] text-[#a9bdb2]">
+            <p className="m-0 max-w-[560px] text-[#a3a3a3]">
               个人跨软件设计体系：第二、第三款软件有自己的风格，验证过的代码沉淀入库。不从零开始，也不照抄上一款。
             </p>
             <div className="relative mt-6 flex flex-wrap items-center gap-2">
-              <GlassButton size="lg" material="tinted" className="bg-brand text-white" asChild>
+              <GlassButton size="lg" material="tinted" className="bg-white text-ink" asChild>
                 <a href="#skills">看 {data.skills.length} 个 Skill</a>
               </GlassButton>
               <GlassButton size="lg" asChild>
@@ -112,16 +112,16 @@ export default function App() {
                   with flowing text; at that size "Glass" showed half-cut, and
                   letters resting at the rim get eaten by its refraction.
                   Pad the phrase with spaces so the glyphs sit clear of both
-                  rims, size the badge for exactly one complete repeat, and
-                  hold the flow still (speed 0). */}
-              <GlassBadge speed={0} className="h-[26px]! w-[108px]! bg-brand text-white">
-                {'  Liquid Glass  '}
+                  rims, widen the badge so one complete phrase reads in the
+                  middle, and hold the flow still (speed 0). */}
+              <GlassBadge speed={0} className="h-[26px]! w-[148px]! bg-graphite text-white">
+                {'    Liquid Glass    '}
               </GlassBadge>
             </div>
           </section>
 
           <GlassCard className="flex flex-col justify-center p-5 sm:p-6">
-            <b className="text-[44px] leading-none text-brand">{data.skills.length}</b>
+            <b className="text-[44px] leading-none text-ink">{data.skills.length}</b>
             <span className="mt-2 text-sm text-muted">
               个 Skill
               <br />
@@ -131,13 +131,13 @@ export default function App() {
 
           {LAYERS.map((layer) => (
             <GlassCard key={layer.no} className="p-5 sm:p-6">
-              <b className="text-brand">{layer.no}</b>
+              <b className="text-ink">{layer.no}</b>
               <p className="mt-2 mb-0 text-sm text-muted">{layer.text}</p>
             </GlassCard>
           ))}
 
           <GlassCard className="flex flex-col justify-center p-5 sm:p-6">
-            <b className="text-[44px] leading-none text-brand">{data.registryRows.length}</b>
+            <b className="text-[44px] leading-none text-ink">{data.registryRows.length}</b>
             <span className="mt-2 text-sm text-muted">
               条验证条目
               <br />
@@ -156,14 +156,14 @@ export default function App() {
                 >
                   <i
                     className="absolute bottom-2 left-2.5 font-mono text-[11px] not-italic"
-                    style={{ color: sw.dark ? '#F7F7F1' : '#12261E' }}
+                    style={{ color: sw.dark ? '#FAFAFA' : '#111111' }}
                   >
                     {sw.label}
                   </i>
                 </div>
               ))}
             </div>
-            <p className="mt-3.5 mb-0 text-sm text-muted">暖白纸感打底，绿色只做强调；金额中性，不要金色。</p>
+            <p className="mt-3.5 mb-0 text-sm text-muted">近白打底、近黑压阵，强调靠明暗对比，不用彩色；金额中性。</p>
           </section>
 
           {SODA_IMAGES.map((img, i) => (
@@ -191,7 +191,7 @@ export default function App() {
             <h2 className="mt-1 mb-3.5 text-2xl font-bold">同一界面，四种风格</h2>
             <img src="assets/style-board.png" alt="同一界面四种风格对照" className="block h-auto w-full rounded-[14px]" loading="lazy" />
             <p className="mx-0.5 mt-2.5 mb-0 text-[13px] text-muted">
-              学 ui-terms 手册的方法：同一任务屏只换风格词对照。Soda 定版为 Apple HIG + 深墨绿，不照搬其他风格。
+              学 ui-terms 手册的方法：同一任务屏只换风格词对照。Soda 定版为 Apple HIG 方向，不照搬其他风格。
             </p>
           </section>
 
@@ -228,9 +228,9 @@ export default function App() {
               <a
                 key={skill.name}
                 href={skill.url}
-                className="tile block p-5 text-inherit no-underline transition-colors hover:border-brand sm:p-6"
+                className="tile block p-5 text-inherit no-underline transition-colors hover:border-graphite/40 sm:p-6"
               >
-                <span className="font-mono text-[12.5px] text-brand">{skill.name}</span>
+                <span className="font-mono text-[12.5px] text-ink">{skill.name}</span>
                 <h3 className="mt-1.5 mb-1.5 text-[17px] font-bold">{skill.title}</h3>
                 <p className="m-0 text-[13.5px] text-muted">{skill.description}</p>
               </a>
@@ -245,7 +245,7 @@ export default function App() {
               <thead>
                 <tr>
                   {data.registryHeader.map((h) => (
-                    <th key={h} className="border-b border-line px-2.5 py-2 text-left text-brand">
+                    <th key={h} className="border-b border-line px-2.5 py-2 text-left text-ink">
                       {h}
                     </th>
                   ))}
@@ -274,7 +274,7 @@ export default function App() {
         <footer className="mt-7 text-[13.5px] text-muted">
           <p className="m-0">
             源码与完整规范在{' '}
-            <a className="text-brand" href={REPO}>
+            <a className="font-medium text-ink underline decoration-smoke underline-offset-2" href={REPO}>
               GitHub 仓库
             </a>
             ；本地校验 <code>python3 scripts/validate-skills.py</code>，网站由 <code>site/</code> 的 React 工程构建（
@@ -282,11 +282,11 @@ export default function App() {
           </p>
           <p className="mt-2 mb-0">
             液态玻璃组件来自{' '}
-            <a className="text-brand" href="https://github.com/bilalgursen/liquid-glass">
+            <a className="font-medium text-ink underline decoration-smoke underline-offset-2" href="https://github.com/bilalgursen/liquid-glass">
               bilalgursen/liquid-glass
             </a>{' '}
             原版文件（MIT，Copyright (c) 2026 Bilal Abdullah Gürşen），组件说明见{' '}
-            <a className="text-brand" href="https://liquidglass.onemorethink.dev">
+            <a className="font-medium text-ink underline decoration-smoke underline-offset-2" href="https://liquidglass.onemorethink.dev">
               liquidglass.onemorethink.dev
             </a>
             。
